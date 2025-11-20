@@ -1,0 +1,255 @@
+/* *{
+   padding: 0;
+   margin: 0;
+}  */
+
+body{
+   background-color: #f4f4f4;
+   color:#555;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 16px;
+   line-height: 1.6em;
+   margin: 0;
+  
+}
+
+#container{
+   width: 90%;
+   margin: auto;
+   overflow:hidden ;
+}
+#main-header{
+   background-color: blue;
+   color: #fff;
+}
+#main-header p{
+   font-style: italic;
+}
+#navbar{
+   background-color: #040303;
+}
+#navbar ul,li{
+   list-style: none;
+   padding: 0;
+   display: flex;
+   padding-right: 30px;
+}
+
+#navbar a{
+   text-decoration: none;
+   color: #fff;
+   padding: 10px;
+   border-radius: 4px;
+   transition: background-color 0.5s ease, 
+               color 0.5s ease, 
+               transform 0.3s ease,
+               box-shadow 0.3s ease;
+
+}
+#navbar a:hover{
+   background-color: darkblue;
+   box-shadow: 0 4px 8px rgba(255, 255, 255, 0.3);
+   transform: translateY(-2px);
+}
+#main{
+   background-color: rgb(199, 210, 210);
+}
+
+#containerr{
+   display: flex;
+   align-items: center;
+   gap: 40px;
+}
+#showcase-img img {
+   border-radius: 10px; 
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+ }
+ figcaption{
+   font-weight: bold;
+   font-size: 20px;
+   text-transform: uppercase;
+   text-align: center;
+    color: blue;
+ }
+
+ #about h2 {
+   font-size: 2.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-align: center;
+   text-decoration: underline;
+ }
+
+ #about p{
+   color: black;
+   font-weight: bold;
+   background-color: beige;
+   padding: 30px;
+   box-sizing: border-box;
+   border-radius: 20px;
+ }
+ #containerrr{
+   display: flex;
+   align-items: center;
+   gap: 30%;
+   margin-top: 50px;
+}
+#interest h2, #skills h2 {
+   font-size: 2.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-align: center;
+   text-decoration: underline;
+ }
+
+ #interest li, #skills li{
+   color: black;
+   font-weight: bold;
+   background-color: beige;
+   padding: 30px;
+   box-sizing: border-box;
+   border-radius: 20px;
+ }
+
+#goals h2{
+   font-size: 2.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-align: center;
+   text-decoration: underline;
+
+}
+#goals h5{
+   font-size: 1.2em;
+   font-weight: bold;
+   color:blue;
+}
+#goals p{
+   color: black;
+   font-weight:1.2em;
+   font-size: 20px;
+   box-sizing: border-box;                                                                                  
+}
+#containerr1{
+   display: flex;
+   align-items: center;
+   gap:10%;
+   margin-top: 50px;
+} 
+
+#quotes h2{
+   font-size: 1.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-align: center;
+   text-decoration: underline;
+
+}
+#quotes h5{
+   color:blue;
+}
+.block{
+   color: black;
+   font-weight:1.2em;
+   font-size: 15px;
+}
+#schedule h2{
+   font-size: 1.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-align: center;
+   text-decoration: underline;
+}
+
+.table-wrapper {
+   border-radius: 20px;
+   overflow: hidden;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   border: 1px solid rgb(197, 181, 181);
+}
+
+table {
+   width: 100%;
+   border-collapse: collapse;
+   border: 1;
+}
+
+thead {
+   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+thead th {
+   color: white;
+   padding: 15px 10px;
+   text-align: left;
+   font-size: 1.3em;
+   font-weight:300px;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+}
+
+tbody tr {
+   transition: all 0.3s ease;
+   border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:last-child {
+   border-bottom: none;
+}
+
+tbody tr:hover {
+   background: linear-gradient(90deg, #f8f9ff 0%, #e8edff 100%);
+   transform: scale(1.01);
+   box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+}
+
+td {
+   padding: 20px;
+   font-size: 1.05em;
+   color: #333;
+}
+
+td:first-child {
+   font-weight: bold;
+   color: #667eea;
+   font-size: 1.2em;
+   width: 120px;
+ 
+}
+
+td:nth-child(2) {
+   color: #764ba2;
+   font-weight: 600;
+   width: 35%;
+}
+
+td:last-child {
+   color: #555;
+   line-height: 1.6;
+}
+#contact h2{
+   font-size: 1.5em;
+   color:blue;
+   margin-bottom: 20px;
+   padding-bottom: 10px;
+   text-decoration: underline;
+   
+}
+#contact p{
+   color: black;
+   font-weight: bold;
+   box-sizing: border-box;
+   border-radius: 20px;
+}
+#main-footer{
+   background: #333;
+   color: #fff;
+   text-align: center;
+   padding: 20px;
+   margin-top: 40px;
+}

@@ -1,0 +1,81 @@
+*{
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+body{
+   background-color: #f5f7fa;
+   padding: 40px;
+   display: flex;
+   justify-content: center;
+}
+form{
+   background-color: #fff;
+   width: 400px;
+   padding: 25px 30px;
+   border:solid rgb(0, 179, 255) 5px  ;
+   border-radius:10px;
+   box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+   font-size: 2rem;
+   color: #ffffff;
+   border-radius: 15px;
+   text-align: center;
+   background-color: aquamarine;
+   padding: 10px;
+   stroke: #333;
+   font-weight: bold;
+   -webkit-text-stroke:2px  #333;
+
+ }
+
+ label{
+   font-weight: bold;
+   display: block;
+   margin-bottom: 6px;
+   color: #333;
+ }
+
+ input[type="text"],
+ input[type="number"],
+ input[type="email"],
+ input[type="date"],
+ input[type="password"],
+ select,
+ textarea {
+   width: 100%;
+   padding: 8px 10px;
+   margin-bottom: 15px;
+   border: 1px solid #2f5ea0;
+   border-radius: 5px;
+   outline: none;
+   transition: border-color 0.3s;
+ }
+ input:focus, select:focus, textarea:focus{
+   border-color: #007bff;
+ }
+ .options label {
+   display: inline-block;
+   margin-right: 15px; 
+   cursor: pointer;
+ }
+ 
+ .options input {
+   margin-right: 5px; 
+ }
+ .form-group {
+   margin-bottom: 15px;
+ }
+button{
+   background-color: #007bff;
+   color: white;
+   padding: 10px 30px ;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+ cursor: pointer;
+ width: 100%;
+ font-size: 16px;
+}
+ 
